@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetin Cafeton - La mejor experiencia de café</title>
+    <meta name="description" content="Cafetin Cafeton - Disfruta del mejor café con un ambiente único y acogedor">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <i class="fas fa-coffee brand-icon"></i>
+                <span class="brand-name">Cafetin Cafeton</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#menu" class="nav-link">Menú</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Bienvenido a <span class="highlight">Cafetin Cafeton</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Donde cada taza cuenta una historia y cada momento se convierte en una experiencia única
+                </p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Ver Menú</a>
+                    <a href="#about" class="btn btn-secondary">Conoce Más</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="coffee-cup">
+                    <i class="fas fa-coffee"></i>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestro Menú</h2>
+                <p class="section-subtitle">Descubre nuestras deliciosas opciones</p>
+            </div>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">Todos</button>
+                <button class="category-btn" data-category="coffee">Cafés</button>
+                <button class="category-btn" data-category="food">Comida</button>
+                <button class="category-btn" data-category="dessert">Postres</button>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-image">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-name">Espresso Clásico</h3>
+                        <p class="menu-description">Intenso y aromático, la base perfecta para tu día</p>
+                        <span class="menu-price">$3.50</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-image">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-name">Cappuccino Especial</h3>
+                        <p class="menu-description">Cremoso y suave, con arte latte incluido</p>
+                        <span class="menu-price">$4.25</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-image">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-name">Café Morado</h3>
+                        <p class="menu-description">Nuestra especialidad única con toque de lavanda</p>
+                        <span class="menu-price">$5.00</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="food">
+                    <div class="menu-image">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-name">Croissant Francés</h3>
+                        <p class="menu-description">Recién horneado, crujiente y mantecoso</p>
+                        <span class="menu-price">$2.75</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="food">
+                    <div class="menu-image">
+                        <i class="fas fa-hamburger"></i>
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-name">Sándwich Gourmet</h3>
+                        <p class="menu-description">Ingredientes frescos en pan artesanal</p>
+                        <span class="menu-price">$6.50</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="dessert">
+                    <div class="menu-image">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-name">Cheesecake Morado</h3>
+                        <p class="menu-description">Cremoso postre con frutos rojos</p>
+                        <span class="menu-price">$4.75</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="section-header">
+                        <h2 class="section-title">Sobre Nosotros</h2>
+                        <p class="section-subtitle">Nuestra pasión por el café</p>
+                    </div>
+                    <p class="about-description">
+                        En Cafetin Cafeton, creemos que cada taza de café es una oportunidad para crear momentos especiales. 
+                        Desde 2020, hemos estado comprometidos con ofrecer la mejor experiencia de café, 
+                        combinando granos de la más alta calidad con un servicio excepcional.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Café 100% orgánico</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ambiente acogedor</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Baristas expertos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-card">
+                        <i class="fas fa-heart"></i>
+                        <h3>Hecho con Amor</h3>
+                        <p>Cada producto es preparado con dedicación y pasión</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contáctanos</h2>
+                <p class="section-subtitle">Estamos aquí para servirte</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Ubicación</h3>
+                            <p>Calle del Café 123<br>Centro Histórico</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>hola@cafetincafeton.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Horarios</h3>
+                            <p>Lun - Vie: 7:00 AM - 9:00 PM<br>Sáb - Dom: 8:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Tu email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Tu mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-coffee brand-icon"></i>
+                    <span class="brand-name">Cafetin Cafeton</span>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cafetin Cafeton. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
